@@ -1,4 +1,4 @@
-# Exercise title
+# Changing bookings safely
 
 ## Goal
 In sql/07-changing-data-transactions-and-constraints/safe-changes.sql, inside one transaction that ends with rollback: insert a booking with returning, cancel it with returning old.status and new.status, upsert the same booking with on conflict and show it updates, and delete it. Before each update or delete, run the matching select and compare its row count with the count psql reports. Then trigger one not-null, check, unique and foreign key violation and record each error and constraint name. 

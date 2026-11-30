@@ -1,0 +1,10 @@
+{
+  "_id": "shift-2026-10-24-north-am",
+  "warehouse": { "id": 1, "name": "North" },
+  "startsAt": "2026-10-24T09:00:00+01:00",
+  "slots": [
+    { "task": "Sorting", "capacity": 4,
+      "bookings": [ { "volunteerId": 1, "name": "Ana Silva", "status": "booked" } ] },
+    { "task": "Cold store", "capacity": 2, "requires": "Food hygiene level 2", "bookings": [] }
+  ]
+}

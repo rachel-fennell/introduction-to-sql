@@ -45,5 +45,5 @@ corrected CTE query:
  Riverside |    200 |     24 |     12.0
 (3 rows)
 
-
 ## Observations
+**figure out explain difference in outputs**
